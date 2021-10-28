@@ -38,7 +38,7 @@ Both Yocto configuration and application code will be hosted on this repository,
 
 # Schedule
 
-TODO
+[https://github.com/cu-ecen-aeld/final-project-georgehodgkins/wiki/Project-Schedule](https://github.com/cu-ecen-aeld/final-project-georgehodgkins/wiki/Project-Schedule)
 
 
 
