@@ -11,7 +11,7 @@ I will use Yocto for the build, following these instructions initially and looki
 
 # Hardware Platform
 
-Of the components in the above block diagram, I will provide everything except the Nano.
+Of the components in the above block diagram, I will provide everything except the Nano. The link above indicates that the Nano is supported by recent versions of Yocto.
 
 # Open Source Projects Used
 
