@@ -1,6 +1,6 @@
 # Overview
 
-The goal of this project is to control a robot arm to follow simple shapes in a 2D plane it sees using an attached webcam. Possible extensions could include supporting 3D recognition or recognizing more complex shapes. I previously implemented this project using MATLAB and an Arduino slave, so the arm is already fully assembled and connected to a relay panel. The block diagram below shows the hardware architecture of the system; the separate robot controller is needed because the Nano does not have an ADC, which is necessary to get position feedback from the arm.
+The goal of this project is to track simple shapes using a webcam and report their position within the field of view by using an LED grid. Possible extensions could include supporting 3D recognition or recognizing more complex shapes. 
 
 ![](https://github.com/cu-ecen-aeld/final-project-georgehodgkins/blob/master/docs/hw_arch.png)
 
@@ -16,7 +16,6 @@ Of the components in the above block diagram, I will provide everything except t
 # Open Source Projects Used
 
 * OpenCV package for Jetson Nano, and any dependencies
-* Arduino SDK
 
 # Previously Discussed Content
 
@@ -25,12 +24,10 @@ I don't plan on using any content from previous assignments, other than the Yoct
 # New Content
 
 * Computer vision
-* Robot arm control
-* SPI command interface
 
 # Shared Material
 
-I'm not aware of any existing coursework that would help with this. I did previously implement the same design using MATLAB, but the architecture of this design is different enough that code is basically irrelevant: there, the Arduino was basically a glorified I/O chip and the host did all the thinking, as opposed to here where the Arduino is given high-level commands and controls the arm based on feedback from the position sensors, which is never sent to the "host" (the Nano).
+N/A
 
 # Source Code Organization
 
