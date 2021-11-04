@@ -31,7 +31,7 @@ N/A
 
 # Source Code Organization
 
-Both Yocto configuration and application code will be hosted on this repository, if that's allowed. Otherwise, I can source the latter from a separate repo.
+Yocto configuration is hosted on this repository. Application code is hosted at [https://github.com/georgehodgkins/aesd-ledimg](https://github.com/georgehodgkins/aesd-ledimg).
 
 # Schedule
 
