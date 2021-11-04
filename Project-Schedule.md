@@ -2,5 +2,5 @@
 | --- | --- | --- |
 | Sprint 2 | :heavy_plus_sign: | https://github.com/cu-ecen-aeld/final-project-georgehodgkins/issues/1 |
 | Sprint 2 | :heavy_plus_sign: | https://github.com/cu-ecen-aeld/final-project-georgehodgkins/issues/4 |
-| Sprint 2 | :x: | https://github.com/cu-ecen-aeld/final-project-georgehodgkins/issues/6
+| Sprint 3 | :x: | https://github.com/cu-ecen-aeld/final-project-georgehodgkins/issues/6
 | Sprint 3 | :red_circle: | https://github.com/cu-ecen-aeld/final-project-georgehodgkins/issues/7 |
