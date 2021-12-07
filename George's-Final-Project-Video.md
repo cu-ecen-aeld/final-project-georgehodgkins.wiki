@@ -1,6 +1,6 @@
 # Overview
 
-This page describes George's contribution to this project.
+This page provides an overview of George's contribution to this project.
 
 # Video Outline
 
@@ -8,7 +8,7 @@ See TODO
 
 The video contains the following:
 * An overview of the layout and interconnection of the hardware components
-* A demonstration of the integrated functionality on the target board
+* A demonstration of the integrated functionality on the target board with discussion of implementation
 * A demonstration of the reference output on the development host
 
 # Challenges
