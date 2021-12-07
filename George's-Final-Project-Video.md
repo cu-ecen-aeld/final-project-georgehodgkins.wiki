@@ -4,7 +4,8 @@ This page provides an overview of George's contribution to this project.
 
 # Video Outline
 
-(https://drive.google.com/file/d/1cGnFSjtkaWinBY8czQ2veP5EN5TBPXFk/view?usp=sharing)[Demo Video Link]
+
+[https://drive.google.com/file/d/1cGnFSjtkaWinBY8czQ2veP5EN5TBPXFk/view?usp=sharing](Demo Video Link)
 
 The video contains the following:
 * An overview of the layout and interconnection of the hardware components
